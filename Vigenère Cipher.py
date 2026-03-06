@@ -27,4 +27,4 @@ def Vigenère_Cipher(message, keyword, decode=False):
             
     return deciphered_message
 
-print(Vigenère_Cipher("barry is the spy", "dog",))
+print(Vigenère_Cipher(message, "friends", True))
